@@ -1,0 +1,1802 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b1423">
+<meta name="description" content="AVERON WEB DEVELOPERS — Professional website development, custom software solutions, e-commerce platforms and digital experiences for businesses worldwide.">
+<meta name="keywords" content="AVERON, Web Development, Software Development, Website Design, Full Stack Development, E-commerce">
+<title>AVERON WEB DEVELOPERS | Digital Experiences & Software Solutions</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+:root {
+    --navy: #0b1423;
+    --navy-light: #121f32;
+    --navy-card: #15243a;
+    --gold: #d6b477;
+    --gold-light: #f0d6a4;
+    --white: #ffffff;
+    --muted: #a5b0c0;
+    --border: rgba(214,180,119,.17);
+    --font: 'DM Sans', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: var(--font);
+    background: var(--navy);
+    color: var(--white);
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+}
+
+.container {
+    width: min(1160px, 90%);
+    margin: auto;
+}
+
+.gold {
+    color: var(--gold);
+}
+
+.section {
+    padding: 105px 0;
+}
+
+.section-heading {
+    max-width: 680px;
+    margin-bottom: 50px;
+}
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    margin-bottom: 17px;
+}
+
+.eyebrow::before {
+    content: "";
+    width: 28px;
+    height: 1px;
+    background: var(--gold);
+}
+
+.section-heading h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(32px, 5vw, 49px);
+    line-height: 1.2;
+    margin-bottom: 17px;
+    letter-spacing: -1.8px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+/* ANNOUNCEMENT */
+
+.announcement {
+    background: linear-gradient(90deg,#1d2b40,#25344a,#1d2b40);
+    text-align: center;
+    padding: 11px 15px;
+    font-size: 12px;
+    color: #e8d7b6;
+    letter-spacing: .3px;
+}
+
+.announcement i {
+    margin-right: 7px;
+    color: var(--gold);
+}
+
+/* HEADER */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(11,20,35,.92);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    height: 82px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-symbol {
+    width: 43px;
+    height: 43px;
+    border: 1px solid var(--gold);
+    border-radius: 13px;
+    display: grid;
+    place-items: center;
+    color: var(--gold);
+    font-family: 'Manrope',sans-serif;
+    font-size: 25px;
+    font-weight: 800;
+    transform: rotate(-5deg);
+}
+
+.brand-text strong {
+    display: block;
+    font-family: 'Manrope',sans-serif;
+    font-size: 16px;
+    letter-spacing: 1.1px;
+}
+
+.brand-text small {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 2.3px;
+    color: var(--gold);
+    margin-top: 4px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 31px;
+    align-items: center;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 13px;
+    color: #c1cad7;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.nav-cta {
+    padding: 12px 19px;
+    border: 1px solid var(--gold);
+    border-radius: 5px;
+    color: var(--gold) !important;
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: 0;
+    color: white;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 690px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 80% 40%,rgba(214,180,119,.10),transparent 38%),
+        radial-gradient(ellipse at 15% 80%,rgba(53,93,140,.12),transparent 40%),
+        var(--navy);
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: .18;
+    background-image:
+        linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),
+        linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);
+    background-size: 65px 65px;
+    mask-image: linear-gradient(to bottom,black,transparent);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 780px;
+    padding: 95px 0;
+}
+
+.status {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 10px 15px;
+    background: rgba(214,180,119,.09);
+    border: 1px solid var(--border);
+    border-radius: 50px;
+    color: var(--gold-light);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.1px;
+    margin-bottom: 29px;
+}
+
+.status-dot {
+    height: 7px;
+    width: 7px;
+    border-radius: 50%;
+    background: #d6b477;
+    box-shadow: 0 0 12px #d6b477;
+}
+
+.hero h1 {
+    font-family: 'Manrope',sans-serif;
+    font-size: clamp(43px,7.5vw,82px);
+    font-weight: 800;
+    line-height: 1.07;
+    letter-spacing: -4px;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    background: linear-gradient(110deg,#f5e1bb,#c69e5e);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero-description {
+    max-width: 600px;
+    color: #aeb9c8;
+    line-height: 1.9;
+    font-size: 16px;
+    margin-bottom: 34px;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 24px;
+    border-radius: 5px;
+    font-weight: 700;
+    font-size: 13px;
+    transition: .3s;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background: linear-gradient(120deg,#ead3a5,#c29b5c);
+    color: #111a28;
+}
+
+.btn-primary:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(214,180,119,.2);
+}
+
+.btn-outline {
+    border: 1px solid rgba(255,255,255,.2);
+    color: white;
+}
+
+.btn-outline:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+}
+
+.hero-decoration {
+    position: absolute;
+    right: -100px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 570px;
+    height: 570px;
+    border: 1px solid rgba(214,180,119,.13);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+}
+
+.hero-decoration::before,
+.hero-decoration::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(214,180,119,.11);
+    border-radius: 50%;
+}
+
+.hero-decoration::before {
+    width: 75%;
+    height: 75%;
+}
+
+.hero-decoration::after {
+    width: 48%;
+    height: 48%;
+}
+
+.hero-core {
+    width: 180px;
+    height: 180px;
+    border: 1px solid var(--gold);
+    border-radius: 38px;
+    display: grid;
+    place-items: center;
+    color: var(--gold);
+    font-family: 'Manrope',sans-serif;
+    font-size: 110px;
+    font-weight: 800;
+    box-shadow: 0 0 90px rgba(214,180,119,.13);
+    transform: rotate(-8deg);
+}
+
+.float-icon {
+    position: absolute;
+    display: grid;
+    place-items: center;
+    width: 55px;
+    height: 55px;
+    background: #18283d;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    color: var(--gold);
+    font-size: 21px;
+    box-shadow: 0 12px 35px rgba(0,0,0,.3);
+}
+
+.float-icon.one {top: 90px;left: 95px;}
+.float-icon.two {bottom: 105px;right: 90px;}
+.float-icon.three {top: 240px;right: 10px;}
+
+/* STATS */
+
+.stats {
+    background: #111e30;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+
+.stat {
+    padding: 35px 20px;
+    text-align: center;
+    border-right: 1px solid var(--border);
+}
+
+.stat:last-child {
+    border: 0;
+}
+
+.stat h3 {
+    font-family: 'Manrope',sans-serif;
+    font-size: 37px;
+    color: var(--gold);
+    margin-bottom: 5px;
+}
+
+.stat p {
+    font-size: 12px;
+    color: var(--muted);
+    letter-spacing: .6px;
+}
+
+/* ABOUT */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.about-visual {
+    position: relative;
+    min-height: 390px;
+    background:
+        radial-gradient(circle at 50% 50%,rgba(214,180,119,.12),transparent 55%),
+        #142238;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+}
+
+.about-visual::before {
+    content: "";
+    position: absolute;
+    width: 270px;
+    height: 270px;
+    border: 1px solid rgba(214,180,119,.35);
+    border-radius: 50%;
+    box-shadow: 0 0 70px rgba(214,180,119,.1);
+}
+
+.about-logo {
+    font-size: 150px;
+    color: var(--gold);
+    font-family: 'Manrope',sans-serif;
+    font-weight: 800;
+    z-index: 2;
+}
+
+.about-tag {
+    position: absolute;
+    bottom: 22px;
+    right: 22px;
+    padding: 13px 17px;
+    background: #1d3049;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 12px;
+    color: var(--gold-light);
+}
+
+.about-copy h2 {
+    font-family: 'Manrope',sans-serif;
+    font-size: clamp(30px,4vw,43px);
+    line-height: 1.25;
+    margin-bottom: 20px;
+    letter-spacing: -1.5px;
+}
+
+.about-copy p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 2;
+    margin-bottom: 17px;
+}
+
+.about-points {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 28px;
+}
+
+.point {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    color: #dce3ed;
+}
+
+.point i {
+    color: var(--gold);
+}
+
+/* SERVICES */
+
+.services {
+    background: #101c2d;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.service-card {
+    position: relative;
+    padding: 30px 26px;
+    background: linear-gradient(145deg,#172840,#111e30);
+    border: 1px solid rgba(255,255,255,.06);
+    border-radius: 12px;
+    transition: .35s;
+    overflow: hidden;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(214,180,119,.5);
+    box-shadow: 0 20px 40px rgba(0,0,0,.18);
+}
+
+.service-icon {
+    height: 52px;
+    width: 52px;
+    border-radius: 12px;
+    background: rgba(214,180,119,.1);
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+    color: var(--gold);
+    margin-bottom: 22px;
+}
+
+.service-card h3 {
+    font-family: 'Manrope',sans-serif;
+    font-size: 17px;
+    margin-bottom: 13px;
+}
+
+.service-card p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* PROJECTS */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.project-card {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    background: #142238;
+    transition: .3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+}
+
+.project-preview {
+    height: 175px;
+    display: grid;
+    place-items: center;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg,#1a304b,#243c57);
+}
+
+.project-preview i {
+    font-size: 55px;
+    color: rgba(214,180,119,.85);
+}
+
+.project-preview::after {
+    content: "";
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 50%;
+}
+
+.project-info {
+    padding: 22px;
+}
+
+.project-info small {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.project-info h3 {
+    font-size: 17px;
+    margin: 10px 0;
+}
+
+.project-info p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* PROCESS */
+
+.process {
+    background: #101c2d;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 18px;
+}
+
+.process-item {
+    padding: 25px 20px;
+    border-top: 1px solid var(--gold);
+    background: rgba(255,255,255,.025);
+}
+
+.process-item span {
+    font-size: 27px;
+    font-weight: 800;
+    color: var(--gold);
+    font-family: 'Manrope',sans-serif;
+}
+
+.process-item h3 {
+    margin: 17px 0 10px;
+    font-size: 15px;
+}
+
+.process-item p {
+    font-size: 12px;
+    line-height: 1.8;
+    color: var(--muted);
+}
+
+/* CTA */
+
+.cta {
+    padding: 90px 0;
+    background:
+        radial-gradient(ellipse at 50% 100%,rgba(214,180,119,.13),transparent 55%),
+        #111e30;
+    text-align: center;
+}
+
+.cta h2 {
+    font-family: 'Manrope',sans-serif;
+    font-size: clamp(32px,5vw,50px);
+    letter-spacing: -1.5px;
+    margin-bottom: 17px;
+}
+
+.cta p {
+    color: var(--muted);
+    font-size: 14px;
+    margin: auto auto 30px;
+    max-width: 600px;
+    line-height: 1.9;
+}
+
+/* CONTACT */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 55px;
+}
+
+.contact-copy h2 {
+    font-family: 'Manrope',sans-serif;
+    font-size: 37px;
+    line-height: 1.2;
+    margin-bottom: 17px;
+}
+
+.contact-copy > p {
+    color: var(--muted);
+    line-height: 1.9;
+    font-size: 13px;
+    margin-bottom: 28px;
+}
+
+.contact-detail {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.contact-detail i {
+    color: var(--gold);
+    font-size: 19px;
+    width: 25px;
+}
+
+.contact-detail small {
+    display: block;
+    color: var(--muted);
+    font-size: 10px;
+    margin-bottom: 5px;
+}
+
+.contact-detail strong {
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.contact-form {
+    padding: 32px;
+    background: #142238;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+}
+
+.contact-form h3 {
+    font-size: 20px;
+    margin-bottom: 23px;
+}
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    display: block;
+    color: #c6d0dd;
+    font-size: 11px;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    background: #0d192a;
+    border: 1px solid rgba(255,255,255,.1);
+    color: white;
+    border-radius: 5px;
+    padding: 13px;
+    outline: none;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: var(--gold);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+.contact-form button {
+    width: 100%;
+    border: 0;
+}
+
+/* FOOTER */
+
+footer {
+    background: #080f1b;
+    border-top: 1px solid var(--border);
+    padding: 45px 0 20px;
+}
+
+.footer-main {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding-bottom: 35px;
+}
+
+.footer-description {
+    max-width: 330px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.9;
+    margin-top: 15px;
+}
+
+.footer-links h4 {
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+
+.footer-links a {
+    display: block;
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 12px;
+}
+
+.footer-links a:hover {
+    color: var(--gold);
+}
+
+.socials {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.socials a {
+    width: 36px;
+    height: 36px;
+    border: 1px solid var(--border);
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: var(--gold);
+    transition: .3s;
+}
+
+.socials a:hover {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,.07);
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+    font-size: 10px;
+    color: #7f8a9a;
+}
+
+/* UPDATE POPUP */
+
+.popup-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(2,8,16,.84);
+    backdrop-filter: blur(9px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    padding: 20px;
+    opacity: 0;
+    visibility: hidden;
+    transition: .35s;
+}
+
+.popup-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.popup {
+    position: relative;
+    max-width: 490px;
+    width: 100%;
+    padding: 43px 35px;
+    background: linear-gradient(145deg,#1a2b43,#0d192a);
+    border: 1px solid rgba(214,180,119,.45);
+    border-radius: 16px;
+    text-align: center;
+    transform: translateY(25px) scale(.96);
+    transition: .35s;
+    box-shadow: 0 30px 100px rgba(0,0,0,.5);
+}
+
+.popup-overlay.active .popup {
+    transform: translateY(0) scale(1);
+}
+
+.popup-close {
+    position: absolute;
+    top: 16px;
+    right: 18px;
+    border: 0;
+    background: transparent;
+    color: #9aa7b8;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.popup-icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 23px;
+    border: 1px solid var(--gold);
+    border-radius: 20px;
+    display: grid;
+    place-items: center;
+    color: var(--gold);
+    font-size: 27px;
+    box-shadow: 0 0 35px rgba(214,180,119,.12);
+}
+
+.popup-label {
+    color: var(--gold);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 13px;
+}
+
+.popup h2 {
+    font-family: 'Manrope',sans-serif;
+    font-size: 27px;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.popup p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.popup button.dismiss {
+    border: 0;
+    width: 100%;
+}
+
+.popup-note {
+    font-size: 10px;
+    color: #7e8a9b;
+    margin-top: 16px;
+}
+
+/* WHATSAPP */
+
+.whatsapp {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 55px;
+    height: 55px;
+    background: #20c878;
+    border-radius: 50%;
+    color: white;
+    display: grid;
+    place-items: center;
+    font-size: 27px;
+    z-index: 500;
+    box-shadow: 0 8px 25px rgba(32,200,120,.25);
+    transition: .3s;
+}
+
+.whatsapp:hover {
+    transform: translateY(-5px);
+}
+
+/* REVEAL */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: .7s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px) {
+    .hero-decoration {
+        opacity: .22;
+        right: -250px;
+    }
+
+    .about-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-grid,
+    .project-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+}
+
+@media(max-width:650px) {
+    .navbar {
+        height: 72px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        background: #101c2d;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 22px 5%;
+        gap: 22px;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-cta {
+        text-align: center;
+    }
+
+    .hero {
+        min-height: 620px;
+    }
+
+    .hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .section {
+        padding: 75px 0;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stat {
+        border-right: 0;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .service-grid,
+    .project-grid,
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-visual {
+        min-height: 300px;
+    }
+
+    .about-points {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form {
+        padding: 23px;
+    }
+
+    .popup {
+        padding: 40px 23px 30px;
+    }
+
+    .footer-main {
+        flex-direction: column;
+    }
+
+    .whatsapp {
+        width: 49px;
+        height: 49px;
+        right: 17px;
+        bottom: 17px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ANNOUNCEMENT -->
+<div class="announcement">
+    <i class="fa-solid fa-circle-info"></i>
+    Our official website is currently being updated. Thank you for your patience.
+</div>
+
+<!-- HEADER -->
+<header>
+    <nav class="navbar container">
+
+        <a href="#home" class="brand">
+            <div class="brand-symbol">A</div>
+            <div class="brand-text">
+                <strong>AVERON</strong>
+                <small>WEB DEVELOPERS</small>
+            </div>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact" class="nav-cta">Contact Us <i class="fa-solid fa-arrow-right"></i></a></li>
+        </ul>
+
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+    <div class="hero-decoration">
+        <div class="hero-core">A</div>
+        <div class="float-icon one"><i class="fa-solid fa-code"></i></div>
+        <div class="float-icon two"><i class="fa-solid fa-laptop-code"></i></div>
+        <div class="float-icon three"><i class="fa-solid fa-globe"></i></div>
+    </div>
+
+    <div class="container">
+        <div class="hero-content reveal">
+
+            <div class="status">
+                <span class="status-dot"></span>
+                OFFICIAL WEBSITE UNDER DEVELOPMENT
+            </div>
+
+            <h1>
+                Building Digital<br>
+                <span>Experiences</span><br>
+                That Matter.
+            </h1>
+
+            <p class="hero-description">
+                We develop modern websites, intelligent software solutions
+                and digital experiences that help businesses, educational
+                institutions and organisations move forward.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#services" class="btn btn-primary">
+                    Explore Our Services <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <a href="#contact" class="btn btn-outline">
+                    Let's Connect <i class="fa-regular fa-envelope"></i>
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- STATISTICS -->
+<section class="stats">
+    <div class="container stats-grid">
+
+        <div class="stat reveal">
+            <h3>28+</h3>
+            <p>PROJECTS COMPLETED</p>
+        </div>
+
+        <div class="stat reveal">
+            <h3>3+</h3>
+            <p>YEARS OF EXPERIENCE</p>
+        </div>
+
+        <div class="stat reveal">
+            <h3>2023</h3>
+            <p>YEAR ESTABLISHED</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+    <div class="container about-grid">
+
+        <div class="about-visual reveal">
+            <div class="about-logo">A</div>
+            <div class="about-tag">
+                <i class="fa-solid fa-star gold"></i>
+                Innovation Through Technology
+            </div>
+        </div>
+
+        <div class="about-copy reveal">
+
+            <div class="eyebrow">WHO WE ARE</div>
+
+            <h2>
+                Technology Meets
+                <span class="gold">Creativity.</span>
+            </h2>
+
+            <p>
+                AVERON WEB DEVELOPERS is a digital development brand
+                established in 2023, focused on creating modern,
+                functional and user-friendly digital solutions.
+            </p>
+
+            <p>
+                We work across business, education and other industries,
+                delivering website development, custom software solutions
+                and digital experiences designed around project requirements.
+            </p>
+
+            <p>
+                Our approach combines thoughtful design, practical
+                functionality and attention to detail.
+            </p>
+
+            <div class="about-points">
+                <div class="point"><i class="fa-solid fa-circle-check"></i> Modern Development</div>
+                <div class="point"><i class="fa-solid fa-circle-check"></i> User-Focused Design</div>
+                <div class="point"><i class="fa-solid fa-circle-check"></i> Custom Solutions</div>
+                <div class="point"><i class="fa-solid fa-circle-check"></i> Global Project Reach</div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section services" id="services">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <div class="eyebrow">WHAT WE DO</div>
+            <h2>Our Digital <span class="gold">Services.</span></h2>
+            <p>
+                Digital development services designed to support
+                businesses, institutions and organisations.
+            </p>
+        </div>
+
+        <div class="service-grid">
+
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+                <h3>Website Development</h3>
+                <p>Modern, responsive and functional websites designed to represent your business professionally.</p>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fa-solid fa-palette"></i></div>
+                <h3>Web Design & UI/UX</h3>
+                <p>Visually engaging interfaces focused on usability, accessibility and user experience.</p>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                <h3>Custom Software</h3>
+                <p>Custom software solutions and web-based systems developed around specific requirements.</p>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+                <h3>E-commerce Development</h3>
+                <p>Online shopping platforms featuring product catalogues, shopping carts and business functionality.</p>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                <h3>Educational Solutions</h3>
+                <p>Websites and digital platforms for educational institutions, learning and academic services.</p>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fa-solid fa-rotate"></i></div>
+                <h3>Website Redesign</h3>
+                <p>Website recreation, redesign and modernisation to improve presentation and usability.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section" id="projects">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <div class="eyebrow">OUR EXPERIENCE</div>
+            <h2>Selected Project <span class="gold">Categories.</span></h2>
+            <p>
+                Our development experience spans different types of
+                digital projects and industry requirements.
+            </p>
+        </div>
+
+        <div class="project-grid">
+
+            <div class="project-card reveal">
+                <div class="project-preview">
+                    <i class="fa-solid fa-building"></i>
+                </div>
+                <div class="project-info">
+                    <small>BUSINESS SOLUTIONS</small>
+                    <h3>Business Websites</h3>
+                    <p>Professional website experiences for business presentation, services and online presence.</p>
+                </div>
+            </div>
+
+            <div class="project-card reveal">
+                <div class="project-preview">
+                    <i class="fa-solid fa-store"></i>
+                </div>
+                <div class="project-info">
+                    <small>E-COMMERCE</small>
+                    <h3>Online Shopping Platforms</h3>
+                    <p>Digital storefronts with product displays and shopping functionality.</p>
+                </div>
+            </div>
+
+            <div class="project-card reveal">
+                <div class="project-preview">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <div class="project-info">
+                    <small>EDUCATION</small>
+                    <h3>Educational Systems</h3>
+                    <p>Web-based educational projects and platforms for learning-related requirements.</p>
+                </div>
+            </div>
+
+            <div class="project-card reveal">
+                <div class="project-preview">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+                <div class="project-info">
+                    <small>WEB APPLICATIONS</small>
+                    <h3>Management Platforms</h3>
+                    <p>Custom web applications and management-oriented digital systems.</p>
+                </div>
+            </div>
+
+            <div class="project-card reveal">
+                <div class="project-preview">
+                    <i class="fa-solid fa-window-maximize"></i>
+                </div>
+                <div class="project-info">
+                    <small>REDESIGN</small>
+                    <h3>Website Recreation</h3>
+                    <p>Recreating and modernising website interfaces to match new design requirements.</p>
+                </div>
+            </div>
+
+            <div class="project-card reveal">
+                <div class="project-preview">
+                    <i class="fa-solid fa-gears"></i>
+                </div>
+                <div class="project-info">
+                    <small>SOFTWARE</small>
+                    <h3>Custom Software Solutions</h3>
+                    <p>Purpose-built software and digital solutions based on individual project needs.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <p style="text-align:center;color:#8997a9;font-size:11px;margin-top:25px;">
+            Project categories shown above represent our areas of work, not individual client case studies.
+        </p>
+
+    </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section process">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <div class="eyebrow">HOW WE WORK</div>
+            <h2>From Concept to <span class="gold">Creation.</span></h2>
+            <p>A structured approach to understanding requirements and delivering digital projects.</p>
+        </div>
+
+        <div class="process-grid">
+
+            <div class="process-item reveal">
+                <span>01</span>
+                <h3>Discover</h3>
+                <p>Understanding your business, objectives and project requirements.</p>
+            </div>
+
+            <div class="process-item reveal">
+                <span>02</span>
+                <h3>Design</h3>
+                <p>Planning the visual experience and the structure of the solution.</p>
+            </div>
+
+            <div class="process-item reveal">
+                <span>03</span>
+                <h3>Develop</h3>
+                <p>Building the website or software with attention to functionality.</p>
+            </div>
+
+            <div class="process-item reveal">
+                <span>04</span>
+                <h3>Deliver</h3>
+                <p>Reviewing the completed work and preparing the project for delivery.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+    <div class="container reveal">
+        <div class="eyebrow" style="justify-content:center;">LET'S BUILD SOMETHING</div>
+
+        <h2>
+            Have an Idea?
+            <span class="gold">Let's Create It.</span>
+        </h2>
+
+        <p>
+            Whether you need a business website, an educational platform
+            or custom software, let's discuss your next digital project.
+        </p>
+
+        <a href="https://wa.me/923002888985" target="_blank" rel="noopener" class="btn btn-primary">
+            Start a Conversation <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+    <div class="container contact-grid">
+
+        <div class="contact-copy reveal">
+
+            <div class="eyebrow">GET IN TOUCH</div>
+
+            <h2>Let's Discuss Your <span class="gold">Project.</span></h2>
+
+            <p>
+                Have a project in mind or need more information about
+                our services? Reach out to AVERON WEB DEVELOPERS.
+            </p>
+
+            <div class="contact-detail">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                    <small>EMAIL ADDRESS</small>
+                    <strong>ranajawadx125@gmail.com</strong>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                    <small>PHONE / WHATSAPP</small>
+                    <strong>+92 300 2888985</strong>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <i class="fa-solid fa-globe"></i>
+                <div>
+                    <small>PROJECT REACH</small>
+                    <strong>Serving project requirements worldwide</strong>
+                </div>
+            </div>
+
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+
+            <h3>Send Us an Enquiry</h3>
+
+            <div class="form-group">
+                <label for="name">Your Full Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required maxlength="100">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Your Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email" required maxlength="150">
+            </div>
+
+            <div class="form-group">
+                <label for="service">Service Required</label>
+                <select id="service" required>
+                    <option value="">Select a service</option>
+                    <option>Website Development</option>
+                    <option>Web Design & UI/UX</option>
+                    <option>Custom Software Development</option>
+                    <option>E-commerce Development</option>
+                    <option>Educational Website</option>
+                    <option>Website Redesign / Recreation</option>
+                    <option>Other Enquiry</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Project Details</label>
+                <textarea id="message" placeholder="Tell us about your project..." required maxlength="2000"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+                Send Enquiry <i class="fa-solid fa-paper-plane"></i>
+            </button>
+
+        </form>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+
+        <div class="footer-main">
+
+            <div>
+                <a href="#home" class="brand">
+                    <div class="brand-symbol">A</div>
+                    <div class="brand-text">
+                        <strong>AVERON</strong>
+                        <small>WEB DEVELOPERS</small>
+                    </div>
+                </a>
+
+                <p class="footer-description">
+                    Creating modern websites and software solutions
+                    with creativity, functionality and attention to detail.
+                </p>
+
+                <div class="socials">
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <a href="#about">About Us</a>
+                <a href="#services">Our Services</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Our Services</h4>
+                <a href="#services">Website Development</a>
+                <a href="#services">Software Development</a>
+                <a href="#services">E-commerce</a>
+                <a href="#services">Website Redesign</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Contact</h4>
+                <a href="mailto:ranajawadx125@gmail.com">Email Us</a>
+                <a href="https://wa.me/923002888985" target="_blank" rel="noopener">WhatsApp</a>
+                <a href="tel:+923002888985">Call Us</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>© <span id="year"></span> AVERON WEB DEVELOPERS. All Rights Reserved.</span>
+            <span>Designed with <span class="gold">creativity</span> and precision.</span>
+        </div>
+
+    </div>
+</footer>
+
+<!-- WEBSITE UPDATING POPUP -->
+<div class="popup-overlay" id="updatePopup" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
+
+    <div class="popup">
+
+        <button class="popup-close" id="closePopup" aria-label="Close popup">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="popup-icon">
+            <i class="fa-solid fa-code"></i>
+        </div>
+
+        <div class="popup-label">AN IMPORTANT ANNOUNCEMENT</div>
+
+        <h2 id="popupTitle">
+            Our Official Website Is <span class="gold">Being Updated.</span>
+        </h2>
+
+        <p>
+            We're working on improving our official digital presence
+            to bring you a better experience. Our team is preparing
+            something new. In the meantime, you can still connect
+            with AVERON WEB DEVELOPERS for enquiries and projects.
+        </p>
+
+        <button class="btn btn-primary dismiss" id="continueBtn">
+            Continue Exploring <i class="fa-solid fa-arrow-right"></i>
+        </button>
+
+        <div class="popup-note">
+            Thank you for your patience and support.
+        </div>
+
+    </div>
+</div>
+
+<!-- WHATSAPP BUTTON -->
+<a href="https://wa.me/923002888985"
+   class="whatsapp"
+   target="_blank"
+   rel="noopener"
+   aria-label="Contact AVERON on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<script>
+"use strict";
+
+/* CURRENT YEAR */
+document.getElementById("year").textContent = new Date().getFullYear();
+
+/* MOBILE NAVIGATION */
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function() {
+    const isOpen = navLinks.classList.toggle("active");
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    menuToggle.innerHTML = isOpen
+        ? '<i class="fa-solid fa-xmark"></i>'
+        : '<i class="fa-solid fa-bars"></i>';
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", function() {
+        navLinks.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+    });
+});
+
+/* WEBSITE UPDATE POPUP */
+const updatePopup = document.getElementById("updatePopup");
+const closePopup = document.getElementById("closePopup");
+const continueBtn = document.getElementById("continueBtn");
+
+function hidePopup() {
+    updatePopup.classList.remove("active");
+    document.body.style.overflow = "";
+}
+
+function showPopup() {
+    updatePopup.classList.add("active");
+    document.body.style.overflow = "hidden";
+}
+
+closePopup.addEventListener("click", hidePopup);
+continueBtn.addEventListener("click", hidePopup);
+
+updatePopup.addEventListener("click", function(event) {
+    if (event.target === updatePopup) {
+        hidePopup();
+    }
+});
+
+document.addEventListener("keydown", function(event) {
+    if (event.key === "Escape" && updatePopup.classList.contains("active")) {
+        hidePopup();
+    }
+});
+
+/* Show popup on each fresh page visit */
+window.addEventListener("load", function() {
+    setTimeout(showPopup, 700);
+});
+
+/* SCROLL REVEAL */
+const revealObserver = new IntersectionObserver(function(entries) {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            revealObserver.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.12
+});
+
+document.querySelectorAll(".reveal").forEach(element => {
+    revealObserver.observe(element);
+});
+
+/* CONTACT FORM - OPENS EMAIL CLIENT */
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const service = document.getElementById("service").value;
+    const message = document.getElementById("message").value.trim();
+
+    if (!name || !email || !service || !message) {
+        alert("Please complete all required fields.");
+        return;
+    }
+
+    if (name.length > 100 || email.length > 150 || message.length > 2000) {
+        alert("Please check the length of your information.");
+        return;
+    }
+
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (!emailPattern.test(email)) {
+        alert("Please enter a valid email address.");
+        return;
+    }
+
+    const subject = encodeURIComponent("Project Enquiry - " + service);
+
+    const body = encodeURIComponent(
+        "Hello AVERON WEB DEVELOPERS,\n\n" +
+        "Name: " + name + "\n" +
+        "Email: " + email + "\n" +
+        "Service: " + service + "\n\n" +
+        "Project Details:\n" + message
+    );
+
+    const mailto = "mailto:ranajawadx125@gmail.com?subject=" +
+        subject + "&body=" + body;
+
+    window.location.href = mailto;
+});
+</script>
+
+</body>
+</html>
